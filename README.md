@@ -1,5 +1,4 @@
 # CodeAlpha - Hangman Game
-# CodeAlpha - Hangman Game
 
 A text-based console Hangman game built in Python as **Task 1** for the CodeAlpha Python Programming Internship.
 
