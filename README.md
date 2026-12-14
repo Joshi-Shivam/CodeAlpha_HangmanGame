@@ -13,5 +13,5 @@ A text-based console Hangman game built in Python as **Task 1** for the CodeAlph
 - Lists, strings, and console input/output
 
 ## How to Run
-1. Clone the repository: `git clone [https://github.com/Joshi-Shivam/CodeAlpha_HangmanGame.git](https://github.com/Joshi-Shivam/CodeAlpha_HangmanGame.git)`
+1. Clone the repository: git clone [https://github.com/Joshi-Shivam/CodeAlpha_HangmanGame.git](https://github.com/Joshi-Shivam/CodeAlpha_HangmanGame.git)
 2. Open the folder and run the script: `python main.py`
